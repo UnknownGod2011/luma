@@ -1,0 +1,5 @@
+/* Loaded only when JavaScript is off: show static content, hide interactive-only parts. */
+.needs-js { display: none !important; }
+.shot img { opacity: 1 !important; }
+.shot figcaption { visibility: visible !important; }
+.haunt-grid { grid-template-columns: minmax(0, 1fr) !important; }

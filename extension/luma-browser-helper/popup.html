@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Luma Browser Helper</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main>
+    <header>
+      <img src="icons/icon-48.png" width="48" height="48" alt="">
+      <div>
+        <h1>Luma Browser Helper</h1>
+        <p>Ask Luma, focus rules and Jarvis browser tasks</p>
+      </div>
+    </header>
+
+    <section class="status-card" aria-live="polite">
+      <div class="status-line">
+        <span id="status-dot" class="status-dot pending"></span>
+        <strong id="status-title">Checking Luma…</strong>
+      </div>
+      <p id="status-detail">Connecting to the Luma app on this PC.</p>
+    </section>
+
+    <section class="privacy-note">
+      <strong>Private by design</strong>
+      <p>
+        This helper talks only to the Luma app on this computer. It shares the
+        hostnames of open tabs (for example youtube.com) so your focus rules work,
+        sends a selection or image to Luma only when you choose “Ask Luma” in the
+        right-click menu, and acts on a page only when you ask Jarvis to.
+      </p>
+      <p><a href="https://luma-companion.vercel.app/privacy" target="_blank" rel="noopener noreferrer">Privacy</a></p>
+    </section>
+
+    <p class="safety">
+      Passwords, OTPs, CAPTCHAs, payment, checkout, and account-security steps
+      stay under your control.
+    </p>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>

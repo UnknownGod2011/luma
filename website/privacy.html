@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy · Luma</title>
+  <meta name="description" content="What Luma keeps on your PC, what goes to the AI provider you choose, and what this website does not collect.">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0F1218">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="stylesheet" href="/css/site.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="/">
+        <img src="/assets/luma-icon-64.png" width="32" height="32" alt="">
+        <span>Luma</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="/#talk">Features</a></li>
+          <li><a href="/#setup">Setup</a></li>
+          <li><a href="/#faq">FAQ</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn-small" href="/download">Download</a>
+    </div>
+  </header>
+
+  <main id="main" class="page">
+    <article class="wrap prose">
+      <h1>Privacy</h1>
+      <p class="updated">Last updated 4 December 2026</p>
+      <p>Luma is a Windows desktop app. There is no Luma account, no sign-in and no analytics. This note covers the app and this website.</p>
+
+      <h2>What stays on your PC</h2>
+      <ul>
+        <li>AI keys you add are encrypted with Windows DPAPI for your Windows user account. Luma sends each key only to its own provider, to make the requests you ask for.</li>
+        <li>Your settings and focus rules are stored on your PC.</li>
+        <li>Haunted focus matches your rules using process names and browser hostnames. Matching happens on your PC. When Talk requests focus status, Gemini receives the current energy, Study counters and matching distraction names.</li>
+      </ul>
+
+      <h2>What goes to an AI provider</h2>
+      <p>Only when you use a feature that needs one, and only to the provider you configured for that request (Google Gemini, OpenAI or Anthropic):</p>
+      <ul>
+        <li><strong>Talk to Luma:</strong> your voice audio, or the messages you type.</li>
+        <li><strong>Ask Luma:</strong> your selected text, snip or selected browser image, with available source app and window or page title. Follow-ups include earlier exchanges.</li>
+        <li><strong>Screen understanding:</strong> an image of your screen, only when you ask for it.</li>
+            <li><strong>Browser tasks:</strong> when you ask Jarvis to act in a browser tab, a bounded snapshot of that page (its visible text and controls) goes to Gemini so it can choose the next step. With browser automation enabled, the planner can request a viewport image. Tool results may include file paths, selected text, clipboard contents or Kiro job details depending on the request.</li>
+      </ul>
+      <p>Each provider handles this data under its own terms and privacy policy, and bills your own account for what you use.</p>
+
+      <h2>Microphone and screen</h2>
+      <p>Luma doesn't listen or watch continuously. It uses the microphone during a voice conversation you start, and captures the screen only when you ask it to or snip a region yourself.</p>
+
+      <h2>Kiro delegation</h2>
+      <p>Tasks you hand to Kiro run through the Kiro CLI with your own Kiro login, in their own workspace folder. Kiro handles them under its own terms.</p>
+
+      <h2>Browser helper</h2>
+      <p>The optional Luma Browser Helper for Chrome and Edge connects to Luma through local native messaging and can retrieve a selected image from its source website. It provides the “Ask Luma” right-click menu and lets haunted focus see which sites are open.</p>
+
+      <h2>This website</h2>
+      <ul>
+        <li>No analytics, cookies, trackers, third-party scripts or web fonts.</li>
+        <li>The site is hosted on Vercel, which processes standard request data, such as IP addresses, to deliver pages. Downloads are served by GitHub Releases, which does the same for files.</li>
+      </ul>
+
+      <h2>Questions</h2>
+      <p>Open an issue on <a href="https://github.com/UnknownGod2011/luma/issues">GitHub</a>.</p>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="/">
+          <img src="/assets/luma-icon-64.png" width="32" height="32" alt="">
+          <span>Luma</span>
+        </a>
+        <p>Built for Kiroween 2026</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer">
+        <ul>
+          <li><a href="https://github.com/UnknownGod2011/luma">GitHub</a></li>
+          <li><a href="https://github.com/UnknownGod2011/luma/releases">Releases</a></li>
+          <li><a href="https://github.com/UnknownGod2011/luma/blob/HEAD/LICENSE">MIT License</a></li>
+          <li><a href="/privacy" aria-current="page">Privacy</a></li>
+        </ul>
+      </nav>
+      <p class="footer-note"><strong>Built with pre-existing work.</strong> Luma reuses earlier work by the same author, Tanush Shah: the Luma crystal pet artwork (September 2026), the keyboard.wtf assistant engine and selection ideas from Cursivis. The full list is in NOTICES.md in the repository.</p>
+      <p class="footer-legal">© 2026 Tanush Shah. Released under the MIT License. Gemini, OpenAI, Claude, Kiro, Chrome and Edge are trademarks of their owners; Luma isn't affiliated with them.</p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,440 @@
+﻿[
+    {
+        "origin":  "keyboard.wtf@877cf745446668f8b3d7d81c77b596a881550aa1",
+        "source":  "Services\\GeminiLiveConversationService.cs",
+        "destination":  "src\\Luma\\Engine\\Services\\GeminiLiveConversationService.cs",
+        "sha256":  "a7b74dc6b896cbd31e48641baa3f2a231123876f52da7fe1fba99dd5a4a1c22a"
+    },
+    {
+        "origin":  "keyboard.wtf@877cf745446668f8b3d7d81c77b596a881550aa1",
+        "source":  "Services\\JarvisAutomationService.cs",
+        "destination":  "src\\Luma\\Engine\\Services\\JarvisAutomationService.cs",
+        "sha256":  "2bc09a7a69488487e1a395eeae38d36ea7824b0452ed5b4776be182b71709625"
+    },
+    {
+        "origin":  "keyboard.wtf@877cf745446668f8b3d7d81c77b596a881550aa1",
+        "source":  "Services\\JarvisPermissionPolicy.cs",
+        "destination":  "src\\Luma\\Engine\\Services\\JarvisPermissionPolicy.cs",
+        "sha256":  "9d70c91c9124dd0a4a02a7326c2d8707bfde62ab436e626870b19ea6ccb8a5f0"
+    },
+    {
+        "origin":  "keyboard.wtf@877cf745446668f8b3d7d81c77b596a881550aa1",
+        "source":  "Services\\JarvisActionHistoryService.cs",
+        "destination":  "src\\Luma\\Engine\\Services\\JarvisActionHistoryService.cs",
+        "sha256":  "c91d55fe5a3e0ff402580da1b66cd2b58fb67606bfa5e7c876efd57a9a31ec1f"
+    },
+    {
+        "origin":  "keyboard.wtf@877cf745446668f8b3d7d81c77b596a881550aa1",
+        "source":  "Services\\JarvisTimerService.cs",
+        "destination":  "src\\Luma\\Engine\\Services\\JarvisTimerService.cs",
+        "sha256":  "c7aeab5a00f259b4d8cb132721f685cb538b175ac9d50bb78079060870cae5d5"
+    },
+    {
+        "origin":  "keyboard.wtf@877cf745446668f8b3d7d81c77b596a881550aa1",
+        "source":  "Services\\JarvisLifecycleAnnouncement.cs",
+        "destination":  "src\\Luma\\Engine\\Services\\JarvisLifecycleAnnouncement.cs",
+        "sha256":  "85e7f5ba39a2679827b470f8e1d5639cd63c2c69569d7ea0a76993ad8e9daa33"
+    },
+    {
+        "origin":  "keyboard.wtf@877cf745446668f8b3d7d81c77b596a881550aa1",
+        "source":  "Services\\IntentMemoryService.cs",
+        "destination":  "src\\Luma\\Engine\\Services\\IntentMemoryService.cs",
+        "sha256":  "1ce16ea1e8f383806c7892aa5e72a437ee6df771c6212562d80d36c5ec4ba474"
+    },
+    {
+        "origin":  "keyboard.wtf@877cf745446668f8b3d7d81c77b596a881550aa1",
+        "source":  "Services\\LearnedMappingService.cs",
+        "destination":  "src\\Luma\\Engine\\Services\\LearnedMappingService.cs",
+        "sha256":  "7a971a4f9738c2aa39c07b274819640f1263645fc7b02fa564ecee0653f80dcb"
+    },
+    {
+        "origin":  "keyboard.wtf@877cf745446668f8b3d7d81c77b596a881550aa1",
+        "source":  "Services\\AppResolverService.cs",
+        "destination":  "src\\Luma\\Engine\\Services\\AppResolverService.cs",
+        "sha256":  "27c020f907a0fa8a968197343b33d301f5a4dcec7af1c7614db6816541d12686"
+    },
+    {
+        "origin":  "keyboard.wtf@877cf745446668f8b3d7d81c77b596a881550aa1",
+        "source":  "Services\\SmartFileSearchService.cs",
+        "destination":  "src\\Luma\\Engine\\Services\\SmartFileSearchService.cs",
+        "sha256":  "58badeba6b61dfb60c56540f297fc13021b918bebed32f54bc2136d16832886e"
+    },
+    {
+        "origin":  "keyboard.wtf@877cf745446668f8b3d7d81c77b596a881550aa1",
+        "source":  "Services\\BrowserLauncherService.cs",
+        "destination":  "src\\Luma\\Engine\\Services\\BrowserLauncherService.cs",
+        "sha256":  "047e9f1fdd3c05e509114ac23d7a0a28d45e73c20ae5582873c395387062a400"
+    },
+    {
+        "origin":  "keyboard.wtf@877cf745446668f8b3d7d81c77b596a881550aa1",
+        "source":  "Services\\FuzzyMatcher.cs",
+        "destination":  "src\\Luma\\Engine\\Services\\FuzzyMatcher.cs",
+        "sha256":  "37cff4828ed04a670e5f89c81a124836e087a569094a8469ddf90d7c5f07da56"
+    },
+    {
+        "origin":  "keyboard.wtf@877cf745446668f8b3d7d81c77b596a881550aa1",
+        "source":  "Services\\GeminiScreenGuidanceService.cs",
+        "destination":  "src\\Luma\\Engine\\Services\\GeminiScreenGuidanceService.cs",
+        "sha256":  "66cb080d81269dd4819d0f9977e5fcc1e50e7a1d0d37e2b410845162e235b721"
+    },
+    {
+        "origin":  "keyboard.wtf@877cf745446668f8b3d7d81c77b596a881550aa1",
+        "source":  "Services\\HotkeyService.cs",
+        "destination":  "src\\Luma\\Engine\\Services\\HotkeyService.cs",
+        "sha256":  "b451e5606fd031c3b290056f183539fe1f79ff54cbd335807b29347954b0956a"
+    },
+    {
+        "origin":  "keyboard.wtf@877cf745446668f8b3d7d81c77b596a881550aa1",
+        "source":  "Services\\NotificationService.cs",
+        "destination":  "src\\Luma\\Engine\\Services\\NotificationService.cs",
+        "sha256":  "28006269f8fd58d030ded89d4268e7f6030da7062f8fd82ad14d0c71371980f8"
+    },
+    {
+        "origin":  "keyboard.wtf@877cf745446668f8b3d7d81c77b596a881550aa1",
+        "source":  "Services\\TtsService.cs",
+        "destination":  "src\\Luma\\Engine\\Services\\TtsService.cs",
+        "sha256":  "c22bfacef3f4bd4831cd19f639e56ca06ad399c69ddac60435e484a0df760f98"
+    },
+    {
+        "origin":  "keyboard.wtf@877cf745446668f8b3d7d81c77b596a881550aa1",
+        "source":  "Services\\TtsPlaybackLease.cs",
+        "destination":  "src\\Luma\\Engine\\Services\\TtsPlaybackLease.cs",
+        "sha256":  "fffb6b16e6c6be0a3cd726d73f8d3383460746cf4359a4990a3bfbbecff6e86c"
+    },
+    {
+        "origin":  "keyboard.wtf@877cf745446668f8b3d7d81c77b596a881550aa1",
+        "source":  "Services\\WindowsStartupService.cs",
+        "destination":  "src\\Luma\\Engine\\Services\\WindowsStartupService.cs",
+        "sha256":  "f8034bd80166cd4a977339d2b19616adb5c08307daec0ab534d158b8fcdf78ee"
+    },
+    {
+        "origin":  "keyboard.wtf@877cf745446668f8b3d7d81c77b596a881550aa1",
+        "source":  "Services\\SettingsService.cs",
+        "destination":  "src\\Luma\\Engine\\Services\\SettingsService.cs",
+        "sha256":  "2cde2e8e4b2730b6312f271c5aa6c37d6137167a3899ab3e2ab4545beb12a575"
+    },
+    {
+        "origin":  "keyboard.wtf@877cf745446668f8b3d7d81c77b596a881550aa1",
+        "source":  "Services\\CommandRegistry.cs",
+        "destination":  "src\\Luma\\Engine\\Services\\CommandRegistry.cs",
+        "sha256":  "97ceb011cfc268a1a008ed70e3abb14bf16e558a34fa9e498b8799e2d22bdf86"
+    },
+    {
+        "origin":  "keyboard.wtf@877cf745446668f8b3d7d81c77b596a881550aa1",
+        "source":  "Helpers\\AppLog.cs",
+        "destination":  "src\\Luma\\Engine\\Helpers\\AppLog.cs",
+        "sha256":  "021b098e502c56fb3cb24b47410f0a3af249debc13b73173ec3f4fb3bf24bc91"
+    },
+    {
+        "origin":  "keyboard.wtf@877cf745446668f8b3d7d81c77b596a881550aa1",
+        "source":  "Helpers\\SecureStore.cs",
+        "destination":  "src\\Luma\\Engine\\Helpers\\SecureStore.cs",
+        "sha256":  "93d219ddb26d4087a7c429e74ffd6df97d14dd4c82abe02f9f8750f2a533b20a"
+    },
+    {
+        "origin":  "keyboard.wtf@877cf745446668f8b3d7d81c77b596a881550aa1",
+        "source":  "Models\\KeyboardWtfState.cs",
+        "destination":  "src\\Luma\\Engine\\Models\\KeyboardWtfState.cs",
+        "sha256":  "55bf59d89f24ff95e3172c79063d9f86ecf7ed07f2292c64319ace609556037e"
+    },
+    {
+        "origin":  "keyboard.wtf@877cf745446668f8b3d7d81c77b596a881550aa1",
+        "source":  "BrowserAutomationProgressForm.cs",
+        "destination":  "src\\Luma\\Engine\\BrowserAutomationProgressForm.cs",
+        "sha256":  "6b972c674ea32623ff04f7350970a59ffae932425c42d912d1f39074110e8d61"
+    },
+    {
+        "origin":  "keyboard.wtf@877cf745446668f8b3d7d81c77b596a881550aa1",
+        "source":  "TimerProgressForm.cs",
+        "destination":  "src\\Luma\\Engine\\TimerProgressForm.cs",
+        "sha256":  "0e08afed25818a87ba7e09d116fbfdeb5852f78c0dda5eabb311707b421de57e"
+    },
+    {
+        "origin":  "keyboard.wtf@877cf745446668f8b3d7d81c77b596a881550aa1",
+        "source":  "Services\\BrowserAutomationV2\\BrowserAutomationCoordinator.cs",
+        "destination":  "src\\Luma\\Engine\\Services\\BrowserAutomationV2\\BrowserAutomationCoordinator.cs",
+        "sha256":  "9e794797eb5a331906148caa5cb2c791c355becfa530d99b5e46e873b1f82056"
+    },
+    {
+        "origin":  "keyboard.wtf@877cf745446668f8b3d7d81c77b596a881550aa1",
+        "source":  "Services\\BrowserAutomationV2\\BrowserAutomationModels.cs",
+        "destination":  "src\\Luma\\Engine\\Services\\BrowserAutomationV2\\BrowserAutomationModels.cs",
+        "sha256":  "0e02202581ae3ac24897e1d24d3583860e1f7335d8f71732ddecf9060373b2ec"
+    },
+    {
+        "origin":  "keyboard.wtf@877cf745446668f8b3d7d81c77b596a881550aa1",
+        "source":  "Services\\BrowserAutomationV2\\BrowserAutomationPlanner.cs",
+        "destination":  "src\\Luma\\Engine\\Services\\BrowserAutomationV2\\BrowserAutomationPlanner.cs",
+        "sha256":  "af35c398df0572c9aea30f9b42c1c92fbe2b9977e0b3ae8ecbc5945fa4d1290e"
+    },
+    {
+        "origin":  "keyboard.wtf@877cf745446668f8b3d7d81c77b596a881550aa1",
+        "source":  "Services\\BrowserAutomationV2\\BrowserAutomationSafetyPolicy.cs",
+        "destination":  "src\\Luma\\Engine\\Services\\BrowserAutomationV2\\BrowserAutomationSafetyPolicy.cs",
+        "sha256":  "c9de658b1f4a02984f15db0bc5bc39ee76371b0ad67a53064357511c8db8dcf0"
+    },
+    {
+        "origin":  "keyboard.wtf@877cf745446668f8b3d7d81c77b596a881550aa1",
+        "source":  "Services\\BrowserAutomationV2\\BrowserAutomationTaskClassifier.cs",
+        "destination":  "src\\Luma\\Engine\\Services\\BrowserAutomationV2\\BrowserAutomationTaskClassifier.cs",
+        "sha256":  "33bde11d8b50dadee3258ea73587a428ee29ce78cde043d6e54d5dd1c0ec866a"
+    },
+    {
+        "origin":  "keyboard.wtf@877cf745446668f8b3d7d81c77b596a881550aa1",
+        "source":  "Services\\BrowserAutomationV2\\BrowserAutomationText.cs",
+        "destination":  "src\\Luma\\Engine\\Services\\BrowserAutomationV2\\BrowserAutomationText.cs",
+        "sha256":  "5bd8766922f95f36856f73df8f1b480f534d6a10bfdd401bb142a4a5c306a609"
+    },
+    {
+        "origin":  "keyboard.wtf@877cf745446668f8b3d7d81c77b596a881550aa1",
+        "source":  "Services\\BrowserAutomationV2\\BrowserAutomationVerifier.cs",
+        "destination":  "src\\Luma\\Engine\\Services\\BrowserAutomationV2\\BrowserAutomationVerifier.cs",
+        "sha256":  "67735cafde2846a64e0be8ee5f4e45b5d90b0e0f8afad0c6e4fa5421d8e5d624"
+    },
+    {
+        "origin":  "keyboard.wtf@877cf745446668f8b3d7d81c77b596a881550aa1",
+        "source":  "Services\\BrowserAutomationV2\\BrowserHelperBridge.cs",
+        "destination":  "src\\Luma\\Engine\\Services\\BrowserAutomationV2\\BrowserHelperBridge.cs",
+        "sha256":  "aa8432d760fdfc8b156d5f0e2a58068d91f50c15c3fd0c85172f884d5d28bcd8"
+    },
+    {
+        "origin":  "keyboard.wtf@877cf745446668f8b3d7d81c77b596a881550aa1",
+        "source":  "Services\\BrowserAutomationV2\\BrowserNativeHostInstaller.cs",
+        "destination":  "src\\Luma\\Engine\\Services\\BrowserAutomationV2\\BrowserNativeHostInstaller.cs",
+        "sha256":  "9e300301232da4daee1ccc597ae7b17004168c6770085f771ee9ee3b828d2064"
+    },
+    {
+        "origin":  "keyboard.wtf@877cf745446668f8b3d7d81c77b596a881550aa1",
+        "source":  "Services\\BrowserAutomationV2\\BrowserNativeMessagingHost.cs",
+        "destination":  "src\\Luma\\Engine\\Services\\BrowserAutomationV2\\BrowserNativeMessagingHost.cs",
+        "sha256":  "7afab4446cfd4678c401d8d6d1ed2578a92bd577b130c472a8fd5a4ed11a2507"
+    },
+    {
+        "origin":  "keyboard.wtf@877cf745446668f8b3d7d81c77b596a881550aa1",
+        "source":  "Services\\BrowserAutomationV2\\BrowserPreRouteReceipt.cs",
+        "destination":  "src\\Luma\\Engine\\Services\\BrowserAutomationV2\\BrowserPreRouteReceipt.cs",
+        "sha256":  "ba22c488f55bdfc8d1574b6b34150807b748b898562789f053740e42ec20c79b"
+    },
+    {
+        "origin":  "keyboard.wtf@877cf745446668f8b3d7d81c77b596a881550aa1",
+        "source":  "Services\\BrowserAutomationV2\\BrowserSemanticControlRanker.cs",
+        "destination":  "src\\Luma\\Engine\\Services\\BrowserAutomationV2\\BrowserSemanticControlRanker.cs",
+        "sha256":  "774fd8ea0693d34ce6222a861b0bbaffb31abeca5d97fb613c724f5b759218cf"
+    },
+    {
+        "origin":  "keyboard.wtf@877cf745446668f8b3d7d81c77b596a881550aa1",
+        "source":  "Services\\BrowserAutomationV2\\BrowserTrustedInput.cs",
+        "destination":  "src\\Luma\\Engine\\Services\\BrowserAutomationV2\\BrowserTrustedInput.cs",
+        "sha256":  "92c1f4c3ce733269d56f0356304122be0652a7348d5db1009c4edd9262b08128"
+    },
+    {
+        "origin":  "keyboard.wtf@877cf745446668f8b3d7d81c77b596a881550aa1",
+        "source":  "extensions\\keyboard-wtf-browser-helper-v2\\service-worker.js",
+        "destination":  "extension\\luma-browser-helper\\service-worker.js",
+        "sha256":  "9fc53eafcb752f22e9e0b1450fb48aa60371b6c54585c86ce600109dd7e5e480"
+    },
+    {
+        "origin":  "keyboard.wtf@877cf745446668f8b3d7d81c77b596a881550aa1",
+        "source":  "extensions\\keyboard-wtf-browser-helper-v2\\content-script.js",
+        "destination":  "extension\\luma-browser-helper\\content-script.js",
+        "sha256":  "3b92fe891202b9e58b571bb9e5cd91c7f9e8bff0a6875ea761b8ed103bbd372a"
+    },
+    {
+        "origin":  "keyboard.wtf@877cf745446668f8b3d7d81c77b596a881550aa1",
+        "source":  "extensions\\keyboard-wtf-browser-helper-v2\\popup.html",
+        "destination":  "extension\\luma-browser-helper\\popup.html",
+        "sha256":  "c69ccf7af5edbab2609e09a274491e93e2852719c7a51ac5b84b9d1c7b1ccb09"
+    },
+    {
+        "origin":  "keyboard.wtf@877cf745446668f8b3d7d81c77b596a881550aa1",
+        "source":  "extensions\\keyboard-wtf-browser-helper-v2\\popup.css",
+        "destination":  "extension\\luma-browser-helper\\popup.css",
+        "sha256":  "94ffcaf0613669546756e15a891c1a028c14d0a75003083d3f423deee4f9f16f"
+    },
+    {
+        "origin":  "keyboard.wtf@877cf745446668f8b3d7d81c77b596a881550aa1",
+        "source":  "extensions\\keyboard-wtf-browser-helper-v2\\popup.js",
+        "destination":  "extension\\luma-browser-helper\\popup.js",
+        "sha256":  "c2de5e9fab36e281c8a5126548d5a45bc766c4f7c216555fcd76ca6d30fc96b5"
+    },
+    {
+        "origin":  "keyboard.wtf@877cf745446668f8b3d7d81c77b596a881550aa1",
+        "source":  "extensions\\keyboard-wtf-browser-helper-v2\\icons\\icon-16.png",
+        "destination":  "extension\\luma-browser-helper\\icons\\icon-16.png",
+        "sha256":  "f740d0d34861afd3a48d67ce56cb780a9391fc386382b3abdc56e1a2222695a7"
+    },
+    {
+        "origin":  "keyboard.wtf@877cf745446668f8b3d7d81c77b596a881550aa1",
+        "source":  "extensions\\keyboard-wtf-browser-helper-v2\\icons\\icon-32.png",
+        "destination":  "extension\\luma-browser-helper\\icons\\icon-32.png",
+        "sha256":  "2648f64d8fa29bb7a5cbc33eddcbce9689725f76c6a79f05f7be099555df1595"
+    },
+    {
+        "origin":  "keyboard.wtf@877cf745446668f8b3d7d81c77b596a881550aa1",
+        "source":  "extensions\\keyboard-wtf-browser-helper-v2\\icons\\icon-48.png",
+        "destination":  "extension\\luma-browser-helper\\icons\\icon-48.png",
+        "sha256":  "d490f56d2525b2c03deb62ee37c7db830f36b3536b17cd7681ae22434854b06e"
+    },
+    {
+        "origin":  "keyboard.wtf@877cf745446668f8b3d7d81c77b596a881550aa1",
+        "source":  "extensions\\keyboard-wtf-browser-helper-v2\\icons\\icon-128.png",
+        "destination":  "extension\\luma-browser-helper\\icons\\icon-128.png",
+        "sha256":  "7b04e4170247b396dbe063ee60b2db65abbd51bb2e2e13a1d58c5e58f89c483c"
+    },
+    {
+        "origin":  "keyboard.wtf@877cf745446668f8b3d7d81c77b596a881550aa1",
+        "source":  "extensions\\keyboard-wtf-browser-helper-v2\\manifest.json",
+        "destination":  "extension\\luma-browser-helper\\manifest.keyboard-wtf.json",
+        "sha256":  "7abec2a967afe92f76d0b2b16f85c5039f55594e38b6a65cf6b484e21b71d1fe"
+    },
+    {
+        "origin":  "keyboard.wtf@877cf745446668f8b3d7d81c77b596a881550aa1",
+        "source":  "installer\\keyboard-wtf.iss",
+        "destination":  "installer\\reference\\keyboard-wtf.iss",
+        "sha256":  "6e837f544e09cc0981f6c5675b654344ee8f5bec58bdeca11283d9e1063355e5"
+    },
+    {
+        "origin":  "keyboard.wtf@877cf745446668f8b3d7d81c77b596a881550aa1",
+        "source":  "scripts\\build-windows-release.ps1",
+        "destination":  "installer\\reference\\build-windows-release.ps1",
+        "sha256":  "9a47a7d02c742112e4a5521684c5924272aaf7cd6e144e6c34dff6c325b6afe7"
+    },
+    {
+        "origin":  "keyboard-wtf-upgrade@b878eea857addc6c9b83cb504e404604f48d2307",
+        "source":  "src\\Helpers\\ClipboardHelper.cs",
+        "destination":  "src\\Luma\\Engine\\Helpers\\ClipboardHelper.cs",
+        "sha256":  "539c969b6ba525eaf821e99c0fcdd073a36e9ca027d977ff36e23992c4f0f34d"
+    },
+    {
+        "origin":  "keyboard-wtf-upgrade@b878eea857addc6c9b83cb504e404604f48d2307",
+        "source":  "src\\Services\\GoSelectionCapture.cs",
+        "destination":  "src\\Luma\\Reference\\GoSelectionCapture.cs.txt",
+        "sha256":  "c4a17de4f40de157b6cfb4f01c7741fea164eadadb8bf8e2f7f301efedb942d7"
+    },
+    {
+        "origin":  "keyboard-wtf-upgrade@b878eea857addc6c9b83cb504e404604f48d2307",
+        "source":  "src\\Go\\GoSmart.cs",
+        "destination":  "src\\Luma\\Reference\\GoSmart.cs.txt",
+        "sha256":  "213ef8cd3ba4de4c3e3335d16b5323d9fbf7219de6b01e70eb6424140503670f"
+    },
+    {
+        "origin":  "keyboard-wtf-upgrade@b878eea857addc6c9b83cb504e404604f48d2307",
+        "source":  "src\\Go\\GoGuided.cs",
+        "destination":  "src\\Luma\\Reference\\GoGuided.cs.txt",
+        "sha256":  "958ca2d18e960bbb2ba090b6f122105e8a6f77c153c05f59920276f705b44d14"
+    },
+    {
+        "origin":  "keyboard-wtf-upgrade@b878eea857addc6c9b83cb504e404604f48d2307",
+        "source":  "src\\Go\\GoRegionCapture.cs",
+        "destination":  "src\\Luma\\Reference\\GoRegionCapture.cs.txt",
+        "sha256":  "7e86ae473fbb902d7f64060683602755fa74b407a584cff8ed94f263f9d2e3e8"
+    },
+    {
+        "origin":  "keyboard-wtf-upgrade@b878eea857addc6c9b83cb504e404604f48d2307",
+        "source":  "src\\Go\\LassoOverlayWindow.xaml",
+        "destination":  "src\\Luma\\Reference\\LassoOverlayWindow.xaml.txt",
+        "sha256":  "87853df08612dd925250f22077a2d3dc2e0e36b732ed5846bc248f4036fd98af"
+    },
+    {
+        "origin":  "keyboard-wtf-upgrade@b878eea857addc6c9b83cb504e404604f48d2307",
+        "source":  "src\\Go\\LassoOverlayWindow.xaml.cs",
+        "destination":  "src\\Luma\\Reference\\LassoOverlayWindow.xaml.cs.txt",
+        "sha256":  "324e3d2655034eb47a751bd7a49b884a29b3da96c028a1bad885fcd8b0ead14b"
+    },
+    {
+        "origin":  "keyboard-wtf-upgrade@b878eea857addc6c9b83cb504e404604f48d2307",
+        "source":  "src\\NativeLumaSprite.cs",
+        "destination":  "src\\Luma\\Reference\\NativeLumaSprite.cs.txt",
+        "sha256":  "0e649cf7b04686f2dca4a65a5b38a86f8420f2b7761f632d710a9b6a91ad63b2"
+    },
+    {
+        "origin":  "keyboard-wtf-upgrade@b878eea857addc6c9b83cb504e404604f48d2307",
+        "source":  "src\\NativeLumaGuide.Pet.cs",
+        "destination":  "src\\Luma\\Reference\\NativeLumaGuide.Pet.cs.txt",
+        "sha256":  "9266af7d0567cfd66dc594272e9ddf5e82b71e2c09d78a31c27559315ba44c72"
+    },
+    {
+        "origin":  "keyboard-wtf-upgrade@b878eea857addc6c9b83cb504e404604f48d2307",
+        "source":  "src\\Services\\DelegatedTasks\\CodexCliProcess.cs",
+        "destination":  "src\\Luma\\Reference\\CodexCliProcess.cs.txt",
+        "sha256":  "f24c87b94d295b6538d33291a8eb399eed10ee684c072064ce6955f45afefa67"
+    },
+    {
+        "origin":  "keyboard-wtf-upgrade@b878eea857addc6c9b83cb504e404604f48d2307",
+        "source":  "src\\Services\\DelegatedTasks\\CodingConnection.cs",
+        "destination":  "src\\Luma\\Reference\\CodingConnection.cs.txt",
+        "sha256":  "d8724ff43e58554e41c04753cd683757a0e003f541ff92bb4f064f0b26ed6208"
+    },
+    {
+        "origin":  "keyboard-wtf-upgrade@b878eea857addc6c9b83cb504e404604f48d2307",
+        "source":  "src\\Services\\DelegatedTasks\\CodingToolInstaller.cs",
+        "destination":  "src\\Luma\\Reference\\CodingToolInstaller.cs.txt",
+        "sha256":  "b2c60f4a05b040fdd8b3b950cf82257b525b53a2fdc1f90639ae8daee538a5e0"
+    },
+    {
+        "origin":  "keyboard-wtf-upgrade@b878eea857addc6c9b83cb504e404604f48d2307",
+        "source":  "src\\Services\\Ai\\Backends\\PersonalGeminiLiveTransport.cs",
+        "destination":  "src\\Luma\\Reference\\PersonalGeminiLiveTransport.cs.txt",
+        "sha256":  "1a2c428159a7141f6830c12d88dc7066a0d54f8f586e23e389d265ae8e743833"
+    },
+    {
+        "origin":  "keyboard-wtf-upgrade@b878eea857addc6c9b83cb504e404604f48d2307",
+        "source":  "production\\site\\luma\\luma.js",
+        "destination":  "website\\luma\\luma.js",
+        "sha256":  "3753bcca2bd90ec2624049d8c2abb6765bddcab80ed1a7797698e9b1f3bb287f"
+    },
+    {
+        "origin":  "keyboard-wtf-upgrade@b878eea857addc6c9b83cb504e404604f48d2307",
+        "source":  "production\\site\\luma\\crystal-dance.js",
+        "destination":  "website\\luma\\crystal-dance.js",
+        "sha256":  "d683e22411da054c46bc8d01ec427e437a4349faebdd3dcb6bf9a50636bffb22"
+    },
+    {
+        "origin":  "keyboard-wtf-upgrade@b878eea857addc6c9b83cb504e404604f48d2307",
+        "source":  "production\\site\\luma\\crystal-growth.js",
+        "destination":  "website\\luma\\crystal-growth.js",
+        "sha256":  "78885d9668c453b354e56dc58182b37027ea4553f98a38263a26bba9ca0cc8d3"
+    },
+    {
+        "origin":  "luma-pet-package (2026-09-24)",
+        "source":  "spritesheet.webp",
+        "destination":  "assets\\luma-pet\\spritesheet.webp",
+        "sha256":  "3968af492f7be6cb2c8c1b62d7b81544311af29aeaf2b2a79358594cc39cda81"
+    },
+    {
+        "origin":  "luma-pet-package (2026-09-24)",
+        "source":  "pet.json",
+        "destination":  "assets\\luma-pet\\pet.json",
+        "sha256":  "feb9b7b8b52f8b8cf1112f677d8ff539b3998ade402d26660ff6275bb55b39cc"
+    },
+    {
+        "origin":  "luma-pet-package (2026-09-24)",
+        "source":  "idle.gif",
+        "destination":  "assets\\luma-pet\\idle.gif",
+        "sha256":  "55f46f0f3ec39b87ad61aa1b66168fcd718b414b51dbd88d4a3509ccbfce5756"
+    },
+    {
+        "origin":  "luma-pet-package (2026-09-24)",
+        "source":  "waving.gif",
+        "destination":  "assets\\luma-pet\\waving.gif",
+        "sha256":  "859117cec74c02007791d260a13c36ede6f3b4f2d02f5a0d35971b1c3f3f7e1e"
+    },
+    {
+        "origin":  "luma-pet-package (2026-09-24)",
+        "source":  "jumping.gif",
+        "destination":  "assets\\luma-pet\\jumping.gif",
+        "sha256":  "bc1fa7bce86657507d33f51dbf9dfdf8417a8e2877b8163a63f3271f7356ce91"
+    },
+    {
+        "origin":  "luma-pet-package (2026-09-24)",
+        "source":  "contact-sheet.png",
+        "destination":  "assets\\luma-pet\\contact-sheet.png",
+        "sha256":  "38ff46fe284c04d6657c3a27f1c156c02649efe1022060c6f2cfb124e818b7db"
+    },
+    {
+        "origin":  "luma-pet-package (2026-09-24)",
+        "source":  "README.md",
+        "destination":  "assets\\luma-pet\\README.md",
+        "sha256":  "4a8541ab259e271ff692260b10399d985e2cf86edfa398b54a411ae8ad8e4d0c"
+    }
+]

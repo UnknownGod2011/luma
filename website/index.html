@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Luma · Your desktop companion, with a little soul</title>
+  <meta name="description" content="Luma is an animated blue crystal pet for Windows 10 and 11. Talk to it, ask it about anything you select, watch distractions drain its colour, and hand coding tasks to the Kiro CLI. No account. Bring your own AI key.">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0F1218">
+  <link rel="canonical" href="https://luma.keyboard.wtf/">
+  <meta property="og:url" content="https://luma.keyboard.wtf/">
+  <meta property="og:image" content="https://luma.keyboard.wtf/assets/screens/haunted.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Luma · Your desktop companion, with a little soul">
+  <meta property="og:description" content="An animated blue crystal pet for Windows 10/11 (x64). No account required. Bring your own AI key.">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="preload" href="/luma/assets/spritesheet.webp" as="image" type="image/webp" fetchpriority="high">
+  <link rel="modulepreload" href="/js/pets.js">
+  <link rel="modulepreload" href="/luma/luma.js">
+  <link rel="modulepreload" href="/luma/crystal-dance.js">
+  <link rel="modulepreload" href="/luma/crystal-growth.js">
+  <link rel="stylesheet" href="/css/site.css">
+  <noscript><link rel="stylesheet" href="/css/noscript.css"></noscript>
+  <script type="module" src="/js/site.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="/">
+        <img src="/assets/luma-icon-64.png" width="32" height="32" alt="">
+        <span>Luma</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="#talk">Talk</a></li>
+          <li><a href="#ask">Ask</a></li>
+          <li><a href="#haunted">Haunted focus</a></li>
+          <li><a href="#kiro">Kiro</a></li>
+          <li><a href="#setup">Setup</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn-small" href="https://github.com/UnknownGod2011/luma/releases/download/v1.0.0/Luma-Setup-1.0.0-x64.exe">Download</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Built with Kiro · Kiroween 2026</p>
+          <h1 id="hero-title">Your desktop has a little soul now.</h1>
+          <p class="lead">Luma is an animated blue crystal that lives on your Windows desktop. Talk to it, ask it about anything you select, watch it fade while distractions are open, and hand coding tasks to Kiro.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="https://github.com/UnknownGod2011/luma/releases/download/v1.0.0/Luma-Setup-1.0.0-x64.exe" aria-describedby="hero-release">
+              <svg class="icon" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M10 3.5v9m0 0L6.5 9M10 12.5 13.5 9M4.5 16h11"/></svg>
+              Download Luma for Windows
+            </a>
+            <a class="btn btn-ghost" href="https://github.com/UnknownGod2011/luma">View on GitHub</a>
+          </div>
+          <p class="fine">Windows 10/11 · x64 · No account required · Bring your own AI key</p>
+
+          <div class="release" id="hero-release" data-release>
+            <p class="release-meta" data-rel-show="fallback"><a href="https://github.com/UnknownGod2011/luma/releases">Release details on GitHub</a></p>
+            <p class="release-meta" data-rel-show="pending" hidden><span data-rel="version-label"></span><span class="release-state">Release build in progress</span></p>
+            <p class="release-meta" data-rel-show="ready" hidden><span data-rel="version-label"></span><span data-rel="size"></span><span data-rel="published-label"></span></p>
+            <p class="release-hash" data-rel-show="ready" hidden>
+              <span class="hash-label">SHA-256</span>
+              <code data-rel="sha256"></code>
+              <button type="button" class="copy-btn" data-copy="sha256">Copy</button>
+            </p>
+            <p class="release-meta" data-rel-show="error" hidden>Release details couldn't be loaded. <a href="https://github.com/UnknownGod2011/luma/releases">See GitHub Releases</a>.</p>
+          </div>
+        </div>
+
+        <div class="hero-pet">
+          <div class="pet-card">
+            <div class="luma-shell hero-shell" data-luma-host="hero">
+              <div class="luma-bubble" data-luma-bubble role="status" hidden><p data-luma-speech></p></div>
+              <div class="luma-stage" data-luma-stage>
+                <div class="luma-pet" data-luma-pet>
+                  <span class="halo" aria-hidden="true"></span>
+                  <span class="ground-shadow" aria-hidden="true"></span>
+                  <button type="button" class="luma-body" data-luma-body aria-label="Make Luma hop"><canvas width="192" height="208" data-luma-sprite aria-hidden="true"></canvas></button>
+                  <span class="luma-sleep" aria-hidden="true">z z</span>
+                </div>
+                <canvas class="luma-particles" data-luma-particles aria-hidden="true"></canvas>
+                <noscript><img class="pet-fallback" src="/luma/assets/idle.gif" width="192" height="208" alt="Luma, a blue crystal pet with dark eyes, idling"></noscript>
+              </div>
+              <div class="pet-controls">
+                <p class="pet-activity"><span class="pet-dot" aria-hidden="true"></span><span data-luma-activity>Luma</span></p>
+                <div class="pet-buttons needs-js">
+                  <button type="button" class="chip-btn" data-luma-play="wave" disabled>Wave</button>
+                  <button type="button" class="chip-btn" data-luma-play="dance" disabled>Dance</button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <p class="pet-caption">This is the real Luma artwork, animated in your browser. Click Luma to make it hop.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="talk"><div class="wrap"><h2>Talk. Ask. Focus.</h2><div class="pillars">
+<article><kbd>Ctrl + Alt + Q</kbd><h3>Talk to Luma</h3><p>Open an app, set a timer or prepare a draft by voice. Type into the same Gemini Live conversation when the room is quiet.</p></article>
+<article id="ask"><kbd>Ctrl + Alt + L</kbd><h3>Ask about anything you select</h3><p>Highlight a passage or snip part of your screen. Get a translation, explanation or reply beside the original.</p></article>
+<article><span class="kicker">Study mode</span><h3>Watch your focus return</h3><p>Choose the distractions that drain your crystal. Close them and study to restore its colour at the same pace.</p></article></div></div></section>
+<section class="section showcase" id="haunted"><div class="wrap split"><div><p class="eyebrow">Haunted focus</p><h2>The distractions that drain you drain its light.</h2><p class="lead">Two figures draw blue-white streams out of the crystal. Its colour retreats from the crown to the last blue facet. On your desktop, Luma stays small enough to work beside.</p></div><figure><video controls playsinline preload="none" poster="/assets/screens/haunted.png" src="/assets/haunting.mp4" aria-label="Recorded Luma haunting and recovery preview"></video><figcaption>Recorded in the Windows app · accelerated preview</figcaption></figure></div></section>
+<section class="section" id="kiro"><div class="wrap split"><div><p class="eyebrow">Built with Kiro</p><h2>Give Luma a bigger task.</h2><p class="lead">Connect your own Kiro CLI account, pick a model and delegate work to a dedicated folder. Follow real updates and permission requests in the task panel, even after your conversation ends.</p></div><figure><img src="/assets/screens/ask.png" alt="A real Ask Luma response about the phases of the Moon"><figcaption>Ask Luma · expanded response</figcaption></figure></div></section>
+    <!-- Setup -->
+    <section class="section setup" id="setup" aria-labelledby="setup-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="setup-title">Get Luma running</h2>
+          <p class="section-lead">One installer for your Windows user account. Everything after step 4 is optional.</p>
+        </div>
+        <ol class="steps">
+          <li class="step">
+            <h3>Download the installer</h3>
+            <p>Use the download button to get the Windows installer from GitHub Releases.</p>
+            <div class="release-card" data-release>
+              <p data-rel-show="fallback"><a href="https://github.com/UnknownGod2011/luma/releases">Release details on GitHub</a></p>
+              <dl class="release-facts" data-rel-show="known" hidden>
+                <div><dt>File</dt><dd><code data-rel="file"></code></dd></div>
+                <div><dt>Version</dt><dd data-rel="version"></dd></div>
+                <div><dt>System</dt><dd data-rel="system"></dd></div>
+                <div data-rel-show="ready" hidden><dt>Size</dt><dd data-rel="size-exact"></dd></div>
+                <div data-rel-show="ready" hidden><dt>Published</dt><dd data-rel="published"></dd></div>
+                <div class="fact-wide" data-rel-show="ready" hidden><dt>SHA-256</dt><dd class="hash-row"><code data-rel="sha256"></code> <button type="button" class="copy-btn" data-copy="sha256">Copy</button></dd></div>
+              </dl>
+              <p class="release-pending" data-rel-show="pending" hidden>Release build in progress. The size and SHA-256 appear here once the installer is published.</p>
+              <p class="release-verify" data-rel-show="ready" hidden>To check your download, run <code data-rel="verify-command">Get-FileHash .\Luma-Setup-1.0.0-x64.exe -Algorithm SHA256</code> in PowerShell from your Downloads folder and compare the result with the SHA-256 above.</p>
+              <p class="release-notes" data-rel="notes" hidden></p>
+              <p data-rel-show="error" hidden>Release details couldn't be loaded. <a href="https://github.com/UnknownGod2011/luma/releases">See GitHub Releases</a>.</p>
+              <p class="release-cta"><a class="btn btn-primary btn-compact" href="https://github.com/UnknownGod2011/luma/releases/download/v1.0.0/Luma-Setup-1.0.0-x64.exe">Download Luma for Windows</a></p>
+            </div>
+          </li>
+          <li class="step">
+            <h3>Run the installer</h3>
+            <p>It installs Luma for your Windows user account only, with no administrator prompt, and opens Luma when it finishes. Everything Luma needs is included in the installer.</p>
+          </li>
+          <li class="step">
+            <h3>If SmartScreen warns you</h3>
+            <p>The installer isn't code-signed, so Windows SmartScreen may show “Windows protected your PC”. Only if you trust the source, choose <strong>More info</strong>, then <strong>Run anyway</strong>. Not sure? Don't run it yet: compare the SHA-256 first, or read the source on GitHub.</p>
+          </li>
+          <li class="step">
+            <h3>Meet Luma</h3>
+            <p>Luma's onboarding walks you through the basics. The pet and haunted focus work straight away, with no AI key.</p>
+          </li>
+          <li class="step">
+            <h3>Add what you need (optional)</h3>
+            <ul class="extras">
+              <li><strong>AI keys.</strong> A Gemini key for Talk and Ask; OpenAI or Anthropic keys also work for Ask. Keys are encrypted on your PC with Windows DPAPI.</li>
+              <li><strong>Kiro.</strong> Connect the Kiro CLI, signed in with your own Kiro account, to delegate coding tasks.</li>
+              <li><strong>Browser helper.</strong> Open <code>chrome://extensions</code> (in Edge, <code>edge://extensions</code>), turn on <strong>Developer mode</strong>, choose <strong>Load unpacked</strong> and select <code class="path">%LOCALAPPDATA%\Programs\Luma\browser-helper</code>. It adds “Ask Luma” to the right-click menu and lets haunted focus see which sites are open.</li>
+            </ul>
+          </li>
+        </ol>
+        <figure class="shot shot-wide">
+          <img src="assets/screens/home.png" alt="Screenshot: Luma's Home window." loading="lazy" decoding="async">
+          <figcaption>Luma's Home window while a distraction is open.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Privacy -->
+    <section class="section privacy" id="privacy" aria-labelledby="privacy-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="privacy-title">Your PC, your keys, your provider</h2>
+          <p class="section-lead">No Luma account, and nothing passes through a Luma server.</p>
+        </div>
+        <div class="card-grid">
+          <article class="card">
+            <svg class="icon icon-card" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M12.5 3.25a4.25 4.25 0 0 0-4.1 5.36L3.25 13.75v3h3v-2h2v-2h2l.86-.86a4.25 4.25 0 1 0 1.39-8.64ZM13.5 6.5h.01"/></svg>
+            <h3>Keys stay on your PC</h3>
+            <p>API keys are encrypted with Windows DPAPI for your user account. Each key is only sent to its own provider, to make your requests.</p>
+          </article>
+          <article class="card">
+            <svg class="icon icon-card" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M3 10h11.5M10.5 6l4 4-4 4M17 4v12"/></svg>
+            <h3>Only the provider you chose</h3>
+            <p>Selected text, snipped images and voice audio go only to the AI provider you configured for that request.</p>
+          </article>
+          <article class="card">
+            <svg class="icon icon-card" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M3 4.5h14v9H3zM7 16.5h6M10 13.5v3"/></svg>
+            <h3>Focus monitoring is local</h3>
+            <p>Haunted focus uses process names and browser hostnames, only to match your list. When you ask about focus, Talk can send Gemini your current status and matching distraction names.</p>
+          </article>
+          <article class="card">
+            <svg class="icon icon-card" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M3.5 16.5V11M8 16.5V7.5M12.5 16.5V9.5M17 16.5V4.5M2.5 2.5l15 15"/></svg>
+            <h3>No analytics</h3>
+            <p>Luma has no analytics or tracking, and neither does this website. No cookies, no third-party scripts, no web fonts.</p>
+          </article>
+        </div>
+        <p class="more-link"><a href="/privacy">Read the full privacy note</a></p>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section faq" id="faq" aria-labelledby="faq-title">
+      <div class="wrap faq-wrap">
+        <h2 id="faq-title">Questions</h2>
+        <div class="faq-list">
+          <details>
+            <summary>Do I need a Luma account?</summary>
+            <p>No. There's no Luma account, sign-in or subscription. You install it and it runs.</p>
+          </details>
+          <details>
+            <summary>What does it cost?</summary>
+            <p>Luma itself is free and open source under the MIT license. If you add an AI key, that provider (Google for Gemini, OpenAI or Anthropic) bills your own account for what you use. The pet and haunted focus work without any key.</p>
+          </details>
+          <details>
+            <summary>Which AI providers can I use?</summary>
+            <p>Gemini, OpenAI and Anthropic, each with your own API key. Talk (voice or typed) runs on Gemini Live, so it needs a Gemini key. Ask Luma can use any of the three.</p>
+          </details>
+          <details>
+            <summary>What happens to my data?</summary>
+            <p>Your keys stay on your PC, encrypted with Windows DPAPI. Selected text, images and audio go only to the provider you configured for that request. Focus monitoring stays on your PC and only uses process names and browser hostnames. There are no analytics. Details are in the <a href="/privacy">privacy note</a>.</p>
+          </details>
+          <details>
+            <summary>Is Luma always listening or watching my screen?</summary>
+            <p>No. Luma uses the microphone during a voice conversation you start, and it looks at your screen only when you ask it to or snip a region yourself.</p>
+          </details>
+          <details>
+            <summary>Why does Windows warn me about the installer?</summary>
+            <p>The installer isn't code-signed, so Windows SmartScreen may show “Windows protected your PC”. Choose <strong>More info</strong>, then <strong>Run anyway</strong>, only if you trust the source. You can compare the installer's SHA-256 with the one on this page, and the source code is on <a href="https://github.com/UnknownGod2011/luma">GitHub</a>.</p>
+          </details>
+          <details>
+            <summary>What counts as “open” for a distraction?</summary>
+            <p>An app on your list counts as open while it has any window, even a minimized one. A site on your list counts as open while it's in any tab of a browser connected through the Luma Browser Helper, whether or not that tab is in front. If Luma can't tell which tabs are open, it doesn't guess: the energy holds still unless another distraction it can see is open.</p>
+          </details>
+          <details>
+            <summary>How do I uninstall Luma?</summary>
+            <p>Open Windows Settings &gt; Apps (Installed apps on Windows 11, Apps &amp; features on Windows 10), find Luma and choose <strong>Uninstall</strong>.</p>
+          </details>
+          <details>
+            <summary>Does Luma run on macOS or Linux?</summary>
+            <p>No. Luma is built for Windows 10 (version 1809 or later) and Windows 11 on x64 PCs.</p>
+          </details>
+          <details>
+            <summary>Was Luma made from scratch for Kiroween?</summary>
+            <p>No. Luma was built for the Kiroween 2026 hackathon on top of earlier work by the same author, Tanush Shah: the Luma crystal pet artwork (September 2026), the keyboard.wtf assistant engine, and selection ideas from Cursivis.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="/">
+          <img src="/assets/luma-icon-64.png" width="32" height="32" alt="">
+          <span>Luma</span>
+        </a>
+        <p>Built with Kiro · Kiroween 2026</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer">
+        <ul>
+          <li><a href="https://github.com/UnknownGod2011/luma">GitHub</a></li>
+          <li><a href="https://github.com/UnknownGod2011/luma/releases">Releases</a></li>
+          <li><a href="https://github.com/UnknownGod2011/luma/blob/HEAD/LICENSE">MIT License</a></li>
+          <li><a href="/privacy">Privacy</a></li>
+        </ul>
+      </nav>
+
+      <p class="footer-legal">© 2026 Tanush Shah. Released under the MIT License. Gemini, OpenAI, Claude, Kiro, Chrome and Edge are trademarks of their owners; Luma isn't affiliated with them.</p>
+    </div>
+  </footer>
+</body>
+</html>

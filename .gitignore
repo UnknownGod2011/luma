@@ -1,0 +1,43 @@
+# Build output
+bin/
+obj/
+dist/
+artifacts/
+*.user
+*.suo
+.vs/
+TestResults/
+
+# Local secrets and machine state (never commit)
+.env
+.env.*
+!.env.example
+*.pfx
+*.pem
+*.key
+keys/
+*.log
+
+# Website build/deploy state
+website/.vercel/
+.vercel/
+node_modules/
+
+# Installer outputs (published to GitHub Releases, not source control)
+installer/output/
+*.exe
+*.msi
+*.zip
+
+# Python
+__pycache__/
+
+# Local development tools, imported design references and machine-only migration scripts
+.codex/
+*.jsonl
+/src/Luma/Reference/
+/installer/reference/
+/extension/luma-browser-helper/manifest.keyboard-wtf.json
+/scripts/import-sources.ps1
+/scripts/rebrand-engine.ps1
+/scripts/patch-live-engine.ps1

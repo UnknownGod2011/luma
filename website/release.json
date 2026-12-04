@@ -1,0 +1,12 @@
+{
+    "version":  "1.0.0",
+    "file":  "Luma-Setup-1.0.0-x64.exe",
+    "url":  "https://github.com/UnknownGod2011/luma/releases/download/v1.0.0/Luma-Setup-1.0.0-x64.exe",
+    "sizeBytes":  66261344,
+    "sha256":  "204f2ad6da5fa6c9eb3d015f3d948149b98cc0a1b23a1062af275d6c8e80c5c4",
+    "published":  "2026-12-04",
+    "os":  "Windows 10 (1809+) / Windows 11",
+    "arch":  "x64",
+    "signed":  false,
+    "notes":  "Per-user installer. Not code-signed: Windows SmartScreen may ask you to confirm."
+}

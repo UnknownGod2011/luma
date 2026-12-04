@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.cs text eol=lf
+*.ps1 text eol=crlf
+*.iss text eol=crlf
+*.png binary
+*.webp binary
+*.gif binary
+*.ico binary

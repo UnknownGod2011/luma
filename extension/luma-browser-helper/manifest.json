@@ -1,0 +1,49 @@
+{
+    "manifest_version":  3,
+    "name":  "Luma Browser Helper",
+    "description":  "Ask Luma from the right-click menu, power Luma\u0027s focus rules with tab hostnames, and let Jarvis act in tabs you ask it to.",
+    "version":  "1.0.0",
+    "key":  "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAnUzJY4jnqHLirRL5F10wWIITd62AkoRQUXxYo5icYHHiA4guPT825iv72f/Q1Py2r00FaTprke9oy5us0BRPr6QA9jxw20ADPAfQBXWgyEwlYvN+IO5t2k2RBcJUNQ4Gb5EczOhNyMQwj394kDCxRQSfphg8+UTBZWECB8sUByATTREAI13jqotn56FMIxWEo/jmH528YiDM+oyt1ZVzd1xcdj2BnFFJ9gM+/wpyeF2cgPnLm0zEQvLDy9/OaB9TnTDRe2epOT9vZBMcCZFweTbJfEXEeF8A7fZf/kLVJ4nvYl9dEdgdFloIKt9jBb7hK2VgUOzIsSLWWtEbOK3vowIDAQAB",
+    "permissions":  [
+                        "nativeMessaging",
+                        "alarms",
+                        "webNavigation",
+                        "tabs",
+                        "scripting",
+                        "contextMenus"
+                    ],
+    "host_permissions":  [
+                             "\u003call_urls\u003e"
+                         ],
+    "background":  {
+                       "service_worker":  "service-worker.js"
+                   },
+    "content_scripts":  [
+                            {
+                                "matches":  [
+                                                "http://*/*",
+                                                "https://*/*"
+                                            ],
+                                "js":  [
+                                           "content-script.js"
+                                       ],
+                                "run_at":  "document_idle",
+                                "all_frames":  true,
+                                "match_origin_as_fallback":  true
+                            }
+                        ],
+    "action":  {
+                   "default_title":  "Luma Browser Helper",
+                   "default_popup":  "popup.html",
+                   "default_icon":  {
+                                        "16":  "icons/icon-16.png",
+                                        "32":  "icons/icon-32.png"
+                                    }
+               },
+    "icons":  {
+                  "16":  "icons/icon-16.png",
+                  "32":  "icons/icon-32.png",
+                  "48":  "icons/icon-48.png",
+                  "128":  "icons/icon-128.png"
+              }
+}
