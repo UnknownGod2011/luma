@@ -1150,11 +1150,11 @@ code.path { word-break: break-all; }
 .hero .eyebrow {display:inline-block;color:#d9cdff;background:#242235;border:1px solid #49415e;border-radius:999px;padding:5px 13px}
 .hero .release-hash,.hero .pet-caption {display:none}
 .hero h1 {font-family:Georgia,serif;font-weight:500;letter-spacing:-.055em;font-size:clamp(3.3rem,6.7vw,6.2rem);line-height:.98}
-.hero .luma-stage {--pet-size:clamp(190px,23vw,290px)}
+.hero .luma-stage {--pet-size:280}
 .pillars {display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin-top:36px}
 .pillars article {border-top:1px solid #484659;padding-top:24px}
 .pillars h3 {margin:18px 0 12px;font-size:1.5rem}
 .pillars p,figcaption {color:var(--muted)}
 .showcase {background:linear-gradient(135deg,#101825,#161323)}
 .split figure {margin:0}.split figure img,.split video {width:100%;height:auto;border-radius:16px}.split figcaption {font-size:.83rem;margin-top:.5rem}
-@media(max-width:700px){.pillars{grid-template-columns:1fr}.hero .luma-stage{--pet-size:165px}.hero-grid{gap:15px}.hero{padding-block:45px}}
+@media(max-width:700px){.pillars{grid-template-columns:1fr}.hero .luma-stage{--pet-size:165}.hero-grid{gap:15px}.hero{padding-block:45px}}
